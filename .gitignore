@@ -1,0 +1,14 @@
+.ngrok2/
+ngrok
+*.log
+*.swp
+*.swo
+tmp/
+install/
+*.tar.gz
+*.zip
+*.o
+*.a
+.DS_Store
+Thumbs.db
+test.txt
